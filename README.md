@@ -46,10 +46,6 @@ vertical split composition, matte off-white art postcard, upper half strictly pr
 - **留白克制**：米白哑光底，大面积留白，无多余装饰
 - **底部排版**：衬线英文标题 + 更小无衬线英文描述（必须英文，中文会乱码）
 
-## 关联
-
-本 skill 是 `surreal-pop-collage`（超现实波普拼贴）的**构图重构变体**。需要「内容改造」（换背景+一个巨物）见 surreal-pop-collage；需要「媒介转换」（速写淡彩）见 ink-sketch-marker-wash。
-
 ## License
 
 MIT
