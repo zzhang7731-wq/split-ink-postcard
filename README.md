@@ -1,5 +1,7 @@
 # 写实·水墨二分明信片 · Split Ink Postcard
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 一个给 AI 编程/agent 工具用的图像生成 skill：把任意照片变成**竖向二分构图的哑光米白明信片**——上半区零改动保留写实摄影原貌，下半区把同一片景物水墨扁平重构为极简几何形态，底部居中排衬线英文标题 + 无衬线英文描述。
 
 > 上半写实、下半水墨、几何重构、色彩复刻、留白克制、底部排版。
